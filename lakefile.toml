@@ -1,0 +1,6 @@
+name = "Advent2026"
+version = "0.1.0"
+defaultTargets = ["Advent2026"]
+
+[[lean_lib]]
+name = "Advent2026"
